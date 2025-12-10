@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|c:\\users\\user\\source\\repos\\employeerecord\\employeerecord\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46C40DED-1E24-45A0-BD27-3760102746DD}|EmployeeRecord\\EmployeeRecord.csproj|solutionrelative:employeerecord\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "EmployeeRecord\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:53:49.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeRecord\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwE4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:08:18.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Models\\Department.cs",
+              "RelativeToolTip": "EmployeeRecord\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:39:59.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Program.cs",
+              "RelativeToolTip": "EmployeeRecord\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:35:14.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EmployeeRecord\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T12:10:25.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "EmployeeRecord\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T07:30:10.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeVm.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\ViewModels\\EmployeeVm.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\ViewModels\\EmployeeVm.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\ViewModels\\EmployeeVm.cs",
+              "RelativeToolTip": "EmployeeRecord\\ViewModels\\EmployeeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:50:42.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EmployeeRecord\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:39:57.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeRecord\\Models\\Employee.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:23:32.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EmployeeRecord\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T13:37:27.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRecord\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\EmployeeRecord\\EmployeeRecord\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EmployeeRecord\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T13:37:19.193Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
